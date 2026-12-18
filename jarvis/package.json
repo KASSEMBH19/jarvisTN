@@ -1,0 +1,19 @@
+{
+  "name": "jarvis",
+  "private": true,
+  "type": "module",
+  "description": "agent project: jarvis",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev",
+    "listen": "node scripts/listen.mjs"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.8.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}
